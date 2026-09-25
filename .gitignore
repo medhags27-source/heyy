@@ -1,0 +1,22 @@
+# Dataset
+dataset/
+
+# DuckDB and temporary database files
+*.duckdb
+*.duckdb.*
+duckdb_tmp/
+candidate_work.duckdb.tmp/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+# Dataset files accidentally placed in src
+src/*.tsv
