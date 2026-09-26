@@ -45,7 +45,7 @@ CREATE OR REPLACE TABLE v11_base AS
 SELECT DISTINCT
     source1_id,
     candidate_id
-FROM v10_candidates
+FROM v9_candidates
 """)
 
 base_count = con.execute("""
@@ -521,7 +521,7 @@ SELECT COUNT(*)
 
 FROM v11_true_pairs AS t
 
-JOIN v10_candidates AS v10
+JOIN v9_candidates AS v10
     ON t.source1_id = v10.source1_id
     AND t.candidate_id = v10.candidate_id
 """).fetchone()[0]
@@ -588,7 +588,7 @@ JOIN v11_address_candidates AS a
     ON t.source1_id = a.source1_id
     AND t.candidate_id = a.candidate_id
 
-LEFT JOIN v10_candidates AS v10
+LEFT JOIN v9_candidates AS v10
     ON t.source1_id = v10.source1_id
     AND t.candidate_id = v10.candidate_id
 
